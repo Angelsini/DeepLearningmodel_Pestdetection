@@ -20,3 +20,5 @@ An open-source deep learning project for pest detection using computer vision an
 ## Author
 
 Angel Sini S A
+
+- Open-source and MIT licensed
