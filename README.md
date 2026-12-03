@@ -18,4 +18,7 @@ An open-source deep learning project for pest detection using computer vision an
 - pestrecognition.ipynb - Training and detection notebook
 
 ## Author
+
 Angel Sini S A
+
+- Open-source and MIT licensed
